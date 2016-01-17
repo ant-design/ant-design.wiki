@@ -1,1 +1,77 @@
-1. 
+## Are you going to provide Angular/Vue(etc...) edition?
+
+No, but [the LICENSE of ant-design](https://github.com/ant-design/ant-design/blob/master/LICENSE) is MIT. So, you can try to implement it with ant-design's [style](https://github.com/ant-design/ant-design/tree/master/style). See: [vue-antd](https://github.com/okoala/vue-antd).
+
+## Are you going to provide Sass/Stylus(etc...) style file?
+
+No, actually, you can convert Less to Sass/Stylus(etc...) with tools(which you can Google).
+
+## Are you going to provide TypeScript/CoffeeScript(etc...) script file?
+
+No, actually, TypeScript/CoffeeScript(etc...) works fine with JavaScript library.
+
+## How to modify antd's color scheme?
+
+See: https://github.com/ant-tool/antd-bin/tree/master/examples/customize-antd-theme .
+
+## How to modify `Menu`/`Button`(etc...)'s style?
+
+You can override its style. But we don't recommend to do so. For ant-design is not only a set of React components, but also a design specification.
+
+## I just want to use `Menu`/`Button`(etc...), but it seems that I have to import the whole antd and its style.
+
+Try [babel-plugin-antd](https://github.com/ant-design/babel-plugin-antd), or import what you need in this way:
+
+```jsx
+import Menu from 'antd/lib/menu';
+```
+
+However, it is impossible to import `Menu`'s style only.
+
+## It doesn't work when I change `defaultValue` dynamically.
+
+The `defaultValue` of `Input`/`Select`(etc...) just works in first render, and please read [React's documentation](https://facebook.github.io/react/docs/forms.html#controlled-components).
+
+## I set the `value` of `Input`/`Select`(etc...), and then, it cannot be changed by user's operation.
+
+Try `defaultValue`, and please read [React's documentation](https://facebook.github.io/react/docs/forms.html#controlled-components).
+
+## I cannot install `antd` and `antd`'s dependencies(etc...). FYI, I live in C mainland.
+
+Long live the Girl Friend Wall! And try [cnpm](http://npm.taobao.org/).
+
+## I set `dependencies.antd` as git repository in package.json, but it doesn't work.
+
+Yes, please install `antd` with npm. If you want to install the latest version, try `npm install antd@beta`.
+
+## `message` is lower case, but other components are capitalized. Typo?
+
+No, for `message` is just a function.
+
+## It seems that `antd` doesn't support server rendering.
+
+Yes, and we have no plan && time to support it now.
+
+## `antd` doesn't work well in mobile.
+
+Yes, `antd` haven't been optimized to do so. Please try // TODO
+
+## Errors && Warnings
+
+Here are some errors && warnings that you may meet while using antd, but most of them are not bugs of antd.
+
+### Adjacent XJS elements must be wrapped in an enclosing tag
+
+An [answer from StackOverflow](http://stackoverflow.com/questions/25034994/how-to-correctly-wrap-few-td-tags-for-jsxtransformer), and please read [React's documentation](http://facebook.github.io/react/docs/displaying-data.html#components-are-just-like-functions).
+
+### React.createElement: type should not be null, undefined, boolean, or number. It should be a string (for DOM elements) or a ReactClass (for composite components)
+
+Please make sure that you import `antd`'s components correctly. Read the corresponding documentation of the `antd`'s version which you use. And pay attention to typo.
+
+### rm is not recognized as an internal or external command
+
+Please read this [issue](https://github.com/ant-design/ant-design/issues/650#issuecomment-164966511), or try Linux/Unix.
+
+### Failed propType: Invalid prop `AAA` of type `BBB` supplied to `CCC`, expected `DDD`. Check the render method of `EEE`.
+
+Please read the corresponding documentation of the `antd`'s version which you use, and make sure that you pass value with correct type to `antd`'s components,
