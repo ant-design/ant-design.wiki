@@ -10,7 +10,7 @@ No, actually, you can convert Less to Sass/Stylus(etc...) with tools(which you c
 
 No, actually, TypeScript/CoffeeScript(etc...) works fine with JavaScript library.
 
-### How to modify antd's color scheme?
+### How to modify antd's colour scheme?
 
 See: https://github.com/ant-tool/antd-bin/tree/master/examples/customize-antd-theme .
 
@@ -54,7 +54,7 @@ Yes, and we have no plan && time to support it now.
 
 ### `antd` doesn't work well in mobile.
 
-Yes, `antd` haven't been optimized to do so. Please try // TODO
+Yes, `antd` haven't been optimized to do so. Please try [react-component](https://github.com/react-component/), those repository which start with 'm-' 'rn-' is designed for mobile.
 
 ### Errors && Warnings
 
