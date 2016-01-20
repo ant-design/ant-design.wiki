@@ -75,3 +75,7 @@ Please read this [issue](https://github.com/ant-design/ant-design/issues/650#iss
 #### Failed propType: Invalid prop `AAA` of type `BBB` supplied to `CCC`, expected `DDD`. Check the render method of `EEE`.
 
 Please read the corresponding documentation of the `antd`'s version which you use, and make sure that you pass value with correct type to `antd`'s components,
+
+#### Unknown option: xxx/package.json.presets
+
+An [answer from Stack Overflow](http://stackoverflow.com/questions/33685365/unknown-option-babelrc-presets).
