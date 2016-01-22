@@ -79,3 +79,7 @@ Please read the corresponding documentation of the `antd`'s version which you us
 #### Unknown option: xxx/package.json.presets
 
 An [answer from Stack Overflow](http://stackoverflow.com/questions/33685365/unknown-option-babelrc-presets).
+
+#### Invariant Violation: findComponentRoot(...): Unable to find element.
+
+You may import React twice. Set React && ReactDOM as external, if you are using webpack, See: [#525](https://github.com/ant-design/ant-design/issues/525). If you are using others(browserify, etc...), please read its documentation and find options which can set React && ReactDOM as external.
