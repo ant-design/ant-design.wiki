@@ -32,6 +32,7 @@ class Button extends React.Component {}
 // Bad
 import React, { Component } from 'react';
 class Button extends Component {}
+```
 
 ## Bind `this` in class definition with ES7 syntax
 
