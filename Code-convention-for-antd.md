@@ -32,3 +32,40 @@ class Button extends React.Component {}
 // Bad
 import React, { Component } from 'react';
 class Button extends Component {}
+
+## Bind `this` in class definition with ES7 syntax
+
+```jsx
+// Good
+class Button extends React.Component {
+  onClick = () => {}
+
+  render() {
+    return <button onClick={this.onClick} />
+  }
+}
+
+// Bad
+class Button extends React.Component {
+  onClick() {}
+
+  render() {
+    return <button onClick={this.onClick.bind(this)} />
+  }
+}
+
+// Bad
+class Button extends React.Component {
+  constructor(props) {
+    super(props);
+
+    this.onClick = this.onClick.bind(this);
+  }
+
+  onClick() {}
+
+  render() {
+    return <button onClick={this.onClick} />
+  }
+}
+```
