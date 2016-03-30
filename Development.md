@@ -2,9 +2,9 @@
 
 ```
 ├── components    # react source code and demos
-├── docs          # Documentation in markdown
+├── docs          # documentation in markdown
 ├── scripts       # 
-├── site          # Website layout and code
+├── site          # website layout and code
 ├── style         # less source code
 └── package.json
 ```
@@ -32,4 +32,4 @@ $ npm run deploy
 $ npm run just-deploy // without npm install, so it is fast
 ```
 
-Npm publish：[[版本发布流程]]
+npm publish tip for Administrators：[[版本发布流程]]
