@@ -70,3 +70,18 @@ class Button extends React.Component {
   }
 }
 ```
+
+## Define static property in class definition
+
+```jsx
+// Good
+class Button extends React.Component {
+  static propTypes = {...}
+  static defaultProps = {...}
+}
+
+// Bad
+class Button extends React.Component {}
+Button.propTypes = {...};
+Button.defaultProps = {...};
+```
