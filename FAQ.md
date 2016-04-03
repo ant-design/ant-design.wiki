@@ -82,6 +82,14 @@ Yes, `antd` haven't been optimized to do so. Please try [react-component](https:
 
 ---
 
+### Does `antd` supply standalone files like 'react' do?
+
+No, we recommend use `npm` to import `antd`, it is simple and ease to maintain.
+
+However, you can still build it by youself. We make a [standalone files build demo](https://github.com/ant-design/antd-init/tree/master/examples/build-antd-standalone) for those who stick to import standalone files in their projects.
+
+---
+
 ### I can't visit `icon` in my network environment.
 
 You should deploy the iconfont files to your network by following this [example](https://github.com/ant-design/antd-init/tree/7c1a33cadb98f2fd8688fe527dd7f98215b9bced/examples/local-iconfont). #1070
@@ -127,3 +135,4 @@ An [answer from Stack Overflow](http://stackoverflow.com/questions/33685365/unkn
 #### Invariant Violation: findComponentRoot(...): Unable to find element.
 
 You may import React twice. Set React && ReactDOM as external, if you are using webpack, See: [#525](https://github.com/ant-design/ant-design/issues/525). If you are using others(browserify, etc...), please read its documentation and find options which can set React && ReactDOM as external.
+
