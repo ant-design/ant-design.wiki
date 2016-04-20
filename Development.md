@@ -22,7 +22,7 @@ Then visit http://127.0.0.1:8001
 
 ---
 
-## Publish site ot [gh-pages](http://ant.design)
+## Publish site to [gh-pages](http://ant.design)
 
 ```bash
 $ npm run deploy
