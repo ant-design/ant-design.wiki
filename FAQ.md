@@ -96,6 +96,12 @@ You should deploy the iconfont files to your network by following this [example]
 
 ---
 
+### How to extend antd's components?
+
+If you need some features which should not be included in antd, try to extend antd's component with [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775). [more](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
+
+---
+
 ### Errors && Warnings
 
 Here are some errors && warnings that you may meet while using antd, but most of them are not bugs of antd.
@@ -135,4 +141,3 @@ An [answer from Stack Overflow](http://stackoverflow.com/questions/33685365/unkn
 #### Invariant Violation: findComponentRoot(...): Unable to find element.
 
 You may import React twice. Set React && ReactDOM as external, if you are using webpack, See: [#525](https://github.com/ant-design/ant-design/issues/525). If you are using others(browserify, etc...), please read its documentation and find options which can set React && ReactDOM as external.
-
