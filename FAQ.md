@@ -34,9 +34,8 @@ Try [babel-plugin-antd](https://github.com/ant-design/babel-plugin-antd), or imp
 
 ```jsx
 import Menu from 'antd/lib/menu';
+import 'antd/lib/button/style/css';
 ```
-
-However, it is impossible to import `Menu`'s style only.
 
 ---
 
