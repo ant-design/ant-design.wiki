@@ -22,6 +22,12 @@ See: https://github.com/ant-tool/antd-bin/tree/master/examples/customize-antd-th
 
 ---
 
+### Would you supply other themes?
+
+No, we follows Ant Design specification. #1241
+
+---
+
 ### How to modify `Menu`/`Button`(etc...)'s style?
 
 You can override its style. But we don't recommend to do so. For ant-design is not only a set of React components, but also a design specification.
