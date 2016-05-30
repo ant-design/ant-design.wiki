@@ -24,7 +24,7 @@ See: https://github.com/ant-tool/antd-bin/tree/master/examples/customize-antd-th
 
 ### Would you supply other themes?
 
-No, we follows Ant Design specification. #1241
+No, we follows Ant Design specification. https://github.com/ant-design/ant-design/issues/issues/1241
 
 ---
 
