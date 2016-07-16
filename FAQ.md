@@ -77,7 +77,11 @@ No, for `message` is just a function.
 
 ### It seems that `antd` doesn't support server rendering.
 
-Yes, and we have no plan && time to support it now.
+Yes, and we have no plan && time to offially support it now.
+
+Also, we fixed lots of issues about server rendering reported by community after 1.x and we will continue to do this.
+
+https://github.com/ant-design/ant-design/issues/215#issuecomment-203791164
 
 ---
 
