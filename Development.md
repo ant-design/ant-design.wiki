@@ -24,11 +24,7 @@ Then visit http://127.0.0.1:8001
 ## Publish site to [gh-pages](http://ant.design)
 
 ```bash
-$ npm run deploy
-```
-
-```bash
-$ npm run just-deploy // without npm install, so it is fast
+$ tnpm update && tnpm run deploy
 ```
 
 npm publish tip for Administrators：[[轮值规则和版本发布流程]]
