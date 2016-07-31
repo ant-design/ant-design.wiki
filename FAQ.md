@@ -90,7 +90,7 @@ https://github.com/ant-design/ant-design/issues/215#issuecomment-203791164
 
 ### `antd` doesn't work well in mobile.
 
-Please check [And Design Mobile](http://mobile.ant.design) for details. `antd` haven't been optimized to do so. You may try [react-component](https://github.com/react-component/), those repositories which start with 'm-' 'rn-' are designed for mobile.
+Please check [And Design Mobile](http://mobile.ant.design) for details. `antd` has not been optimized to do so. You may try [react-component](https://github.com/react-component/), those repositories which start with 'm-' 'rn-' are designed for mobile.
 
 ---
 
