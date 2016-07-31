@@ -6,7 +6,7 @@ No, but [the LICENSE of ant-design](https://github.com/ant-design/ant-design/blo
 
 ### Are you going to provide Sass/Stylus(etc...) style file?
 
-No, actually, you can convert Less to Sass/Stylus(etc...) with tools(which you can Google).
+No, actually, you can convert Less to Sass/Stylus(etc...) with tools (which you can Google).
 
 ---
 
@@ -24,13 +24,13 @@ See: https://github.com/ant-tool/antd-bin/tree/master/examples/customize-antd-th
 
 ### Would you supply other themes?
 
-No, we follow Ant Design specification. https://github.com/ant-design/ant-design/issues/issues/1241
+No, we follow Ant Design specification. https://github.com/ant-design/ant-design/issues/1241
 
 ---
 
 ### How to modify `Menu`/`Button`(etc...)'s style?
 
-You can override its style. But we don't recommend to do so. For ant-design is not only a set of React components, but also a design specification.
+You can override its style. But we don't recommend to do so. ant-design is not only a set of React components, but also a design specification.
 
 ---
 
@@ -42,7 +42,10 @@ Try [babel-plugin-antd](https://github.com/ant-design/babel-plugin-antd), or imp
 import Menu from 'antd/lib/menu';
 import 'antd/lib/button/style/css';
 ```
-
+or (ES6 way):
+```javascript
+import { Menu, Breadcrumb, Icon } from 'antd';
+```
 ---
 
 ### It doesn't work when I change `defaultValue` dynamically.
@@ -51,7 +54,7 @@ The `defaultValue` of `Input`/`Select`(etc...) just works in first render, and p
 
 ---
 
-### I set the `value` of `Input`/`Select`(etc...), and then, it cannot be changed by user's operation.
+### I set the `value` of `Input`/`Select`(etc...), and then, it cannot be changed by user's action.
 
 Try `defaultValue`, and please read [React's documentation](https://facebook.github.io/react/docs/forms.html#controlled-components).
 
@@ -71,13 +74,13 @@ Yes, please install `antd` with npm. If you want to install the latest version, 
 
 ### `message` is lower case, but other components are capitalized. Typo?
 
-No, for `message` is just a function.
+No, as `message` is just a function.
 
 ---
 
 ### It seems that `antd` doesn't support server rendering.
 
-Yes, and we have no plan && time to offially support it now.
+Yes, and we have no plan & time to officially support it now.
 
 Also, we fixed lots of issues about server rendering reported by community after 1.x and we will continue to do this.
 
@@ -87,7 +90,7 @@ https://github.com/ant-design/ant-design/issues/215#issuecomment-203791164
 
 ### `antd` doesn't work well in mobile.
 
-Yes, `antd` haven't been optimized to do so. Please try [react-component](https://github.com/react-component/), those repository which start with 'm-' 'rn-' is designed for mobile.
+Please check [And Design Mobile](http://mobile.ant.design) for details. `antd` haven't been optimized to do so. You may try [react-component](https://github.com/react-component/), those repositories which start with 'm-' 'rn-' are designed for mobile.
 
 ---
 
@@ -111,9 +114,9 @@ If you need some features which should not be included in antd, try to extend an
 
 ---
 
-### Errors && Warnings
+### Errors & Warnings
 
-Here are some errors && warnings that you may meet while using antd, but most of them are not bugs of antd.
+Here are some errors & warnings that you may meet while using antd, but most of them are not bugs of antd.
 
 ---
 
@@ -149,4 +152,4 @@ An [answer from Stack Overflow](http://stackoverflow.com/questions/33685365/unkn
 
 #### Invariant Violation: findComponentRoot(...): Unable to find element.
 
-You may import React twice. Set React && ReactDOM as external, if you are using webpack, See: [#525](https://github.com/ant-design/ant-design/issues/525). If you are using others(browserify, etc...), please read its documentation and find options which can set React && ReactDOM as external.
+You may import React twice. Set React & ReactDOM as external, if you are using webpack, See: [#525](https://github.com/ant-design/ant-design/issues/525). If you are using others(browserify, etc...), please read its documentation and find options which can set React & ReactDOM as external.
