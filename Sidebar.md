@@ -6,6 +6,7 @@
   - [**Development**](/ant-design/ant-design/wiki/Development)
   - [**Code convention for antd**](/ant-design/ant-design/wiki/Code-convention-for-antd)
   - [**Configuration for Documentation and Demo**](/ant-design/ant-design/wiki/Configuration-for-Documentation-and-Demo)
+  - [**Collaborators**](/ant-design/ant-design/wiki/Collaborators)
 - Maintaining
   - [**旧版文档发布流程**](/ant-design/ant-design/wiki/%E6%97%A7%E7%89%88%E6%96%87%E6%A1%A3%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
   - [**设计文档上传流程**](/ant-design/ant-design/wiki/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3%E4%B8%8A%E4%BC%A0%E6%B5%81%E7%A8%8B)
