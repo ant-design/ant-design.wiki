@@ -26,7 +26,7 @@ We already had [some wikis](https://github.com/ant-design/ant-design/wiki), but 
 
 ### Feel free to create a PR to ...
 
-You may need to read [the development guide](https://github.com/ant-design/ant-design/wiki/Development) first.
+You may need to read [the development guide](https://github.com/ant-design/ant-design/wiki/Development) and [CONTRIBUTING.md](https://github.com/ant-design/ant-design/blob/master/.github/CONTRIBUTING.md) first.
 
 #### Improve Documentation and Demo
 
