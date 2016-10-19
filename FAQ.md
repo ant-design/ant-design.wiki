@@ -10,9 +10,9 @@ No, actually, you can convert Less to Sass/Stylus(etc...) with tools (which you 
 
 ---
 
-### Are you going to provide TypeScript/CoffeeScript(etc...) script file?
+### Are you going to provide CoffeeScript(etc...) script file?
 
-No, actually, TypeScript/CoffeeScript(etc...) works fine with JavaScript library.
+No, actually, CoffeeScript(etc...) works fine with JavaScript library.
 
 ---
 
@@ -36,7 +36,7 @@ You can override its style. But we don't recommend to do so. ant-design is not o
 
 ### I just want to use `Menu`/`Button`(etc...), but it seems that I have to import the whole antd and its style.
 
-Try [babel-plugin-antd](https://github.com/ant-design/babel-plugin-antd), or import what you need in this way:
+Try [babel-plugin-import](https://github.com/ant-design/babel-plugin-import), or import what you need in this way:
 
 ```jsx
 import Menu from 'antd/lib/menu';
@@ -96,9 +96,7 @@ Please check [And Design Mobile](http://mobile.ant.design) for details. `antd` h
 
 ### Does `antd` supply standalone files like 'react' do?
 
-No, we recommend use `npm` to import `antd`, it is simple and ease to maintain.
-
-However, you can still build it by youself. We make a [standalone files build demo](https://github.com/ant-design/antd-init/tree/master/examples/build-antd-standalone) for those who stick to import standalone files in their projects.
+Yep, you can [import `antd` with script tag](https://ant.design/docs/react/install?locale=en-US#Import-in-Browser). But we recommend use `npm` to import `antd`, it is simple and ease to maintain.
 
 ---
 
