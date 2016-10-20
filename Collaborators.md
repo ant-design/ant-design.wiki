@@ -6,11 +6,9 @@ If you had contributed to Ant Design for a long time, and you are going to contr
 
 After you being a collaborator of Ant Design, you will get some [permissions](https://help.github.com/articles/permission-levels-for-a-user-account-repository/#collaborator-access-on-a-repository-owned-by-a-user-account), but we recommend you to follow the following advice for a better Ant Design.
 
-### Don't push to `master` and stable branch directly
+### Feel free to anwser and close issues
 
-If you want to add feature for latest version(`master`) or fix bug in stable version(`[version]-stable`), you can create a pull request. And we hope that you can follow [tips about pull request](https://github.com/ant-design/ant-design/blob/master/.github/CONTRIBUTING.md#tips-about-pull-request).
-
-But you can create/delete your own branch on [ant-design](https://github.com/ant-design/ant-design) anytime, if you don't want to fork it.
+We encourage you to anwser, resolve and close daily issues, help more people to use `antd` in correct way.
 
 ### Feel free to apply labels to issues and PRs
 
@@ -31,6 +29,12 @@ We already had [some wikis](https://github.com/ant-design/ant-design/wiki), but 
 ### Feel free to create a PR to ...
 
 You may need to read [the development guide](https://github.com/ant-design/ant-design/wiki/Development) and [CONTRIBUTING.md](https://github.com/ant-design/ant-design/blob/master/.github/CONTRIBUTING.md) first.
+
+### Try not to push to `master` and stable branch directly
+
+If you want to add feature for latest version(`master`) or fix bug in stable version(`[version]-stable`), you can create a pull request. And we hope that you can follow [tips about pull request](https://github.com/ant-design/ant-design/blob/master/.github/CONTRIBUTING.md#tips-about-pull-request).
+
+But you can create/delete your own branch on [ant-design](https://github.com/ant-design/ant-design) anytime, if you don't want to fork it.
 
 #### Improve Documentation and Demo
 
