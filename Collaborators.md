@@ -20,7 +20,7 @@ e.g.
 * Someone report a bug, and you had re-produced it locally. Just apply `Bug` to it.
 * Someone create an issue, and you remember that there is an similar existing issue. Just comment the existing issue's link in this duplicated issue and apply `Duplicate` to it.
 
-### Try to answer questions in [issues](https://github.com/ant-design/ant-design/issues) & [Stack Overflow](http://stackoverflow.com/questions/tagged/antdesign) & [Segment Fault](https://segmentfault.com/t/antdesign) & [Gitter](https://gitter.im/ant-design/ant-design)
+### Try to answer questions in [issues](https://github.com/ant-design/ant-design/issues) & [Stack Overflow](http://stackoverflow.com/questions/tagged/antd) & [Segment Fault](https://segmentfault.com/t/antd) & [Gitter](https://gitter.im/ant-design/ant-design)
 
 Though `antd` was published in 2015, it is still a new thing for many developers. Ant Design team has tried to answer every question which is asked by developers. But it will be better that all the collaborators can help those new comers.
 
