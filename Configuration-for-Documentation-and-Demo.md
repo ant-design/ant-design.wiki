@@ -13,14 +13,15 @@ Configurations of documentation and demo are different.
 
 ### Demo
 
-If a Markdown file is under a folder named `demo`, it is a demo. e.g.: https://github.com/ant-design/ant-design/blob/e1a6123aa6a4cf47b3be8d681692b7256d4485c6/components/checkbox/demo/controller.md
+If a Markdown file is under a folder named `demo`, it is a demo. Here is an [example](https://github.com/ant-design/ant-design/blob/e1a6123aa6a4cf47b3be8d681692b7256d4485c6/components/checkbox/demo/controller.md).
 
-- `order: number` 在当前页面下的展示顺序。
-- `title: string | Object` 演示标题，可以使一个字符串，或者对象。当为对象时，对应的域为对应语言的标题。
-  - zh-CN
-  - en-US
-- `hidden: boolean` 隐藏此演示区块。
-- `only: boolean`  只展示此演示。
+- `title: string | Object` The title of demo. If it is an object, it has the following fields:
+  - `zh-CN: string`
+  - `en-US: string`
+- `debug: boolean` This demo is just for debugging, and it will be threw away while building.
+- `order: number` The order of demo. 
+  > Normal demo should start from `0` to `n`, demo for debugging should start from `-1` to `-n`.
+- `only: boolean` Only show this demo. It's useful to debug locally.
 
 ### Documentation
 
