@@ -151,6 +151,3 @@ An [answer from Stack Overflow](http://stackoverflow.com/questions/33685365/unkn
 #### Invariant Violation: findComponentRoot(...): Unable to find element.
 
 You may import React twice. Set React & ReactDOM as external, if you are using webpack, See: [#525](https://github.com/ant-design/ant-design/issues/525). If you are using others(browserify, etc...), please read its documentation and find options which can set React & ReactDOM as external.
-
-#### Collapse component issue
-I think this is not a problem about  antd's usage,but a bug of Collapse component.According to the documentation, You told me that ‘activeKey’ can be as Array, but when I set, Component does not work any more
