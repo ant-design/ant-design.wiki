@@ -7,6 +7,12 @@ Follows TypeScript's type style.
 * `string[]`
 * `number`
 
+## Function
+
+```
+(selectedRowKeys: string[], selectedRows: <T>[]) => any;
+```
+
 ## Using `|` for multiple types：
 
 Markdown requires `\` to escape `|` in table.
