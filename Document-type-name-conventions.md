@@ -15,13 +15,13 @@ Markdown requires `\` to escape `|` in table.
 boolean\|number
 ```
 
-## If a prop accepts any kind of react node：
+## If a prop accepts any kind of React node：
 
 ```
 string|ReactNode
 ```
 
-## If a prop only accepts string or a single react element:
+## If a prop only accepts string or a single React element:
 
 ```
 string|ReactElement
