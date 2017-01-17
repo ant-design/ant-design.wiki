@@ -2,10 +2,12 @@ Follows TypeScript's type style.
 
 ## Lowercase basic types：
 
-* `boolean`
-* `string`
-* `string[]`
-* `number`
+* `boolean` for boolean values;
+* `string` for string values;
+* `string[]` for array values;
+* `number` for number values;
+* `any` for any value;
+* `object` for plain objects;
 
 ## Function
 
