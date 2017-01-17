@@ -1,5 +1,3 @@
-# Document type name conversations
-
 Follows TypeScript's type style.
 
 ## Lowercase basic types：
