@@ -10,7 +10,7 @@ Follows TypeScript's type style.
 ## Function
 
 ```
-(selectedRowKeys: string[], selectedRows: <T>[]) => any;
+(selectedRowKeys: string[], selectedRows: <T>[]) => any
 ```
 
 ## Using `|` for multiple types：
