@@ -27,7 +27,7 @@ string|ReactNode
 string|ReactElement
 ```
 
-## If a `prop` only accepts specific element：
+## If a prop only accepts specific element：
 
 ```
 Menu.Item
