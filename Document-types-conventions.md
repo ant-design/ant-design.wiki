@@ -1,6 +1,6 @@
 Follows TypeScript's type style.
 
-## Lowercase basic types：
+## Lowercase type names：
 
 * `boolean` for boolean values;
 * `string` for string values;
