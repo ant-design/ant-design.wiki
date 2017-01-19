@@ -24,6 +24,12 @@ string[]
 Array<string|number>
 ```
 
+## Enum
+
+```
+`primary`|`ghost`|`dashed`
+```
+
 ## Using `|` for multiple types：
 
 Markdown requires `\` to escape `|` in table.
