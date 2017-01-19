@@ -27,7 +27,7 @@ Array<string|number>
 ## Enum
 
 ```
-`primary`|`ghost`|`dashed`
+'primary'|'ghost'|'dashed'
 ```
 
 ## Using `|` for multiple types：
