@@ -4,7 +4,7 @@ Follows TypeScript's type style.
 
 * `boolean` for boolean values;
 * `string` for string values;
-* `string[]` for array values;
+* `Array<>` for array values;
 * `number` for number values;
 * `any` for any value;
 * `object` for plain objects;
