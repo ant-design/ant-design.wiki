@@ -49,7 +49,7 @@ string|ReactElement
 ```
 Menu.Item
 
-# for array
+// for array
 Menu.Item[]
 ```
 
