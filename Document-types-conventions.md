@@ -15,6 +15,15 @@ Follows TypeScript's type style.
 (selectedRowKeys: string[], selectedRows: <T>[]) => any
 ```
 
+## Array
+
+```
+string[]
+
+// element has multiple types
+Array<string|number>
+```
+
 ## Using `|` for multiple types：
 
 Markdown requires `\` to escape `|` in table.
