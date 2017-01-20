@@ -67,7 +67,7 @@ ReactElement<InputProps>
 
 ## Link to a inner type
 
-1. Get type link: https://github.com/ant-design/ant-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/cascader/index.tsx#L9
+1. Get type's permanent link: https://github.com/ant-design/ant-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/cascader/index.tsx#L9
 1. Using https://git.io shorten url
 
 ```
