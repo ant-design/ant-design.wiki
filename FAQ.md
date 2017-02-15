@@ -16,15 +16,15 @@ No, actually, CoffeeScript(etc...) works fine with JavaScript library.
 
 ---
 
-### How could I use `antd` with webpack2?
+### How to use `antd` with webpack2?
 
-Check this issue: https://github.com/ant-design/ant-design/issues/4491
+See: https://github.com/ant-design/ant-design/issues/4491
 
 ---
 
 ### How to modify antd's colour scheme?
 
-See: https://github.com/ant-tool/antd-bin/tree/master/examples/customize-antd-theme .
+See: https://ant.design/docs/react/customize-theme .
 
 ---
 
