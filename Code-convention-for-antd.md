@@ -34,7 +34,7 @@ import React, { Component } from 'react';
 class Button extends Component {}
 ```
 
-## Bind `this` in class definition with ES7 syntax
+## Bind `this` in class definition with ES6 syntax
 
 ```jsx
 // Good
