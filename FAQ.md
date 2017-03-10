@@ -66,6 +66,12 @@ Try `defaultValue`, and please read [React's documentation](https://facebook.git
 
 ---
 
+### antd override my global styles!
+
+Yes, antd is designed to develop a complete background application, we override some global styles for styling convenience and it can't be removed now.
+
+---
+
 ### I cannot install `antd` and `antd`'s dependencies(etc...). FYI, I live in C mainland.
 
 Long live the Girl Friend Wall! And try [cnpm](http://npm.taobao.org/).
@@ -78,19 +84,21 @@ Yes, please install `antd` with npm. If you want to install the latest version, 
 
 ---
 
-### `message` is lower case, but other components are capitalized. Typo?
+### `message` and `notification` is lower case, but other components are capitalized. Typo?
 
-No, as `message` is just a function.
+No, as `message` is just a function, not a React Component.
 
 ---
 
 ### It seems that `antd` doesn't support server rendering.
 
-Yes, and we have no plan & time to officially support it now.
+~~Yes, and we have no plan & time to officially support it now.~~
 
-Also, we fixed lots of issues about server rendering reported by community after 1.x and we will continue to do this.
+~~Also, we fixed lots of issues about server rendering reported by community after 1.x and we will continue to do this.~~
 
-https://github.com/ant-design/ant-design/issues/215#issuecomment-203791164
+~~https://github.com/ant-design/ant-design/issues/215#issuecomment-203791164~~
+
+We support it after `antd@2.0.0`!
 
 ---
 
