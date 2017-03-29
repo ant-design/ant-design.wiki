@@ -21,10 +21,38 @@ Then visit http://127.0.0.1:8001
 
 ---
 
+## Test Case and Lint
+
+### lint source code
+
+```bash
+$ npm run lint
+```
+
+### Run all test cases
+
+```bash
+$ npm test
+```
+
+### Run test cases for one file
+
+```bash
+$ npm test -- components/button/__test__/index.test.js
+```
+
+### Update snapshot files
+
+```bash
+$ npm test -- -u
+```
+
+---
+
 ## Publish site to [gh-pages](http://ant.design)
 
 ```bash
-$ tnpm update && tnpm run deploy
+$ npm update && npm run deploy
 ```
 
 npm publish tip for Administrators：[[轮值规则和版本发布流程]]
