@@ -6,9 +6,9 @@ If you had contributed to Ant Design for a long time, and you are going to contr
 
 After you being a collaborator of Ant Design, you will get some [permissions](https://help.github.com/articles/permission-levels-for-a-user-account-repository/#collaborator-access-on-a-repository-owned-by-a-user-account), but we recommend you to follow the following advice for a better Ant Design.
 
-### Feel free to anwser and close issues
+### Feel free to answer and close issues
 
-We encourage you to anwser, resolve and close daily issues, help more people to use `antd` in correct way.
+We encourage you to answer, resolve and close daily issues, help more people to use `antd` in correct way.
 
 ### Feel free to apply labels to issues and PRs
 
