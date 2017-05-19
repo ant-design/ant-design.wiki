@@ -66,7 +66,7 @@ The `defaultXxxx` (like `defaultValue`) of `Input`/`Select`(etc...) only works i
 
 ### I set the `value` of `Input`/`Select`(etc...), and then, it cannot be changed by user's action.
 
-Try `defaultValue`, and please read [React's documentation](https://facebook.github.io/react/docs/forms.html#controlled-components).
+Try `defaultValue` or `onChange` to change `value`, and please read [React's documentation](https://facebook.github.io/react/docs/forms.html#controlled-components).
 
 ---
 
