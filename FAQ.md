@@ -169,3 +169,13 @@ An [answer from Stack Overflow](http://stackoverflow.com/questions/33685365/unkn
 #### Invariant Violation: findComponentRoot(...): Unable to find element.
 
 You may import React twice. Set React & ReactDOM as external, if you are using webpack, See: [#525](https://github.com/ant-design/ant-design/issues/525). If you are using others(browserify, etc...), please read its documentation and find options which can set React & ReactDOM as external.
+
+---
+
+#### Does you guys have any channel for donation? like alipay.
+
+No yet.
+
+#### Why not?
+
+Alibaba will pay us.
