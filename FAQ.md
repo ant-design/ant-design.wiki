@@ -40,6 +40,8 @@ Use `<Select getPopupContianer={trigger => triggerParent}>` to render the dropdo
 
 https://ant.design/components/select/#Select-props
 
+---
+
 ### How to modify antd's colour scheme?
 
 See: https://ant.design/docs/react/customize-theme .
