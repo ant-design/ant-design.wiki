@@ -26,6 +26,20 @@ See: https://github.com/ant-design/ant-design/issues/4491
 
 ---
 
+### Popover will disappear when I click Select/DatePicker/TimePicker inside it, How to resolve it?
+
+Use `<Select getPopupContianer={trigger => triggerParent}>` to render the dropdown in Popover. (Or other getXxxxContainer props)
+
+https://ant.design/components/select/#Select-props
+
+---
+
+### Select dropdown will scroll with page?
+
+Use `<Select getPopupContianer={trigger => triggerParent}>` to render the dropdown in Popover. (Or other getXxxxContainer props)
+
+https://ant.design/components/select/#Select-props
+
 ### How to modify antd's colour scheme?
 
 See: https://ant.design/docs/react/customize-theme .
