@@ -26,19 +26,23 @@ See: https://github.com/ant-design/ant-design/issues/4491
 
 ---
 
-### Popover will disappear when I click Select/DatePicker/TimePicker inside it, How to resolve it?
+### Select/Dropdown/DatePicker/TimePicker/Popover/Popconfirm will disappear when I click another popup component inside it, How to resolve it?
 
 Use `<Select getPopupContianer={trigger => triggerParent}>` to render the dropdown in Popover. (Or other getXxxxContainer props)
 
 https://ant.design/components/select/#Select-props
+
+related issue: https://github.com/ant-design/ant-design/issues/3487 https://github.com/ant-design/ant-design/issues/3438
 
 ---
 
-### Select dropdown will scroll with page?
+### Select/Dropdown/DatePicker/TimePicker/Popover/Popconfirm will scroll with page?
 
 Use `<Select getPopupContianer={trigger => triggerParent}>` to render the dropdown in Popover. (Or other getXxxxContainer props)
 
 https://ant.design/components/select/#Select-props
+
+related issue: https://github.com/ant-design/ant-design/issues/3487 https://github.com/ant-design/ant-design/issues/3438
 
 ---
 
