@@ -32,7 +32,7 @@ Use `<Select getPopupContianer={trigger => triggerParent}>` to render the dropdo
 
 https://ant.design/components/select/#Select-props
 
-related issue: https://github.com/ant-design/ant-design/issues/3487 https://github.com/ant-design/ant-design/issues/3438
+related issue: [#3487](https://github.com/ant-design/ant-design/issues/3487) [#3438](https://github.com/ant-design/ant-design/issues/3438)
 
 ---
 
@@ -42,7 +42,7 @@ Use `<Select getPopupContianer={trigger => triggerParent}>` to render the dropdo
 
 https://ant.design/components/select/#Select-props
 
-related issue: https://github.com/ant-design/ant-design/issues/3487 https://github.com/ant-design/ant-design/issues/3438
+related issue: [#3487](https://github.com/ant-design/ant-design/issues/3487) [#3438](https://github.com/ant-design/ant-design/issues/3438)
 
 ---
 
