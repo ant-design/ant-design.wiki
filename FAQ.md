@@ -59,6 +59,10 @@ or (ES6 way):
 import { Menu, Breadcrumb, Icon } from 'antd';
 ```
 
+### How to optimize momentjs bundle size with webpack?
+
+See: https://github.com/jmblog/how-to-optimize-momentjs-with-webpack
+
 ### It doesn't work when I change `defaultValue` dynamically.
 
 The `defaultXxxx` (like `defaultValue`) of `Input`/`Select`(etc...) only works in first render. It is a specification of React, please read [React's documentation](https://facebook.github.io/react/docs/forms.html#controlled-components).
