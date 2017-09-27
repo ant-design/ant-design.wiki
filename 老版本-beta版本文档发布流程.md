@@ -1,3 +1,5 @@
+## 老版本
+
 - http://09x.ant.design
 - http://010x.ant.design
 
@@ -26,3 +28,11 @@
 6. 到 godday 上建一个 CNAME 记录，将 `{version}.ant.design` 指到 ant-design.github.io。
 
 7. 完成，等待 DNS 生效。
+
+---
+
+## beta 版本
+
+流程基本如上。仓库地址为：https://github.com/ant-design/beta.ant.design
+
+注意 CNAME 内容保持为 `beta.ant.design`。
