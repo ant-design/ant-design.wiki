@@ -127,7 +127,7 @@ Alibaba will pay us.
 
 Here are some errors & warnings that you may meet while using antd, but most of them are not bugs of antd.
 
-### Adjacent XJS elements must be wrapped in an enclosing tag
+### Adjacent JSX elements must be wrapped in an enclosing tag
 
 An [answer from StackOverflow](http://stackoverflow.com/questions/25034994/how-to-correctly-wrap-few-td-tags-for-jsxtransformer), and please read [React's documentation](http://facebook.github.io/react/docs/displaying-data.html#components-are-just-like-functions).
 
