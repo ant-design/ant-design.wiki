@@ -20,7 +20,7 @@ See: https://github.com/ant-design/ant-design/issues/4491
 
 ### `Select Dropdown DatePicker TimePicker Popover Popconfirm` will disappear when I click another popup component inside it, How to resolve it?
 
-Use `<Select getPopupContianer={trigger => trigger.parentNode}>` to render component inside Popover. (Or other getXxxxContainer props)
+Use `<Select getPopupContainer={trigger => trigger.parentNode}>` to render component inside Popover. (Or other getXxxxContainer props)
 
 https://ant.design/components/select/#Select-props
 
