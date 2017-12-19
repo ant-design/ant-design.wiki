@@ -28,7 +28,7 @@ related issue: [#3487](https://github.com/ant-design/ant-design/issues/3487) [#3
 
 ### `Select Dropdown DatePicker TimePicker Popover Popconfirm` will scroll with page?
 
-Use `<Select getPopupContianer={trigger => trigger.parentNode}>` to render component inside the scroll area. (Or other getXxxxContainer props)
+Use `<Select getPopupContainer={trigger => trigger.parentNode}>` to render component inside the scroll area. (Or other getXxxxContainer props)
 
 https://ant.design/components/select/#Select-props
 
