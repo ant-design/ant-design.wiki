@@ -2,7 +2,7 @@ Search in the questions about React first: https://reactfaq.site
 
 ---
 
-### Are you going to provide Angular/Vue(etc...) edition?
+### Are you going to provide Vue(etc...) edition?
 
 No, but [the LICENSE of ant-design](https://github.com/ant-design/ant-design/blob/master/LICENSE) is MIT. So, you can try to implement it with ant-design's [style](https://github.com/ant-design/ant-design/tree/master/style). See: [vue-antd](https://github.com/okoala/vue-antd).
 
