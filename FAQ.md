@@ -113,7 +113,7 @@ You should deploy the iconfont files to your network by following this [example]
 
 If you need some features which should not be included in antd, try to extend antd's component with [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775). [more](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
 
-### Does you guys have any channel for donation? like alipay.
+### Does you guys have any channel for donation? like paypal or alipay.
 
 No yet.
 
