@@ -6,7 +6,7 @@
 ├── scripts       # 
 ├── site          # website layout and code
 └── package.json
-```d
+```
 
 ## Local development
 
