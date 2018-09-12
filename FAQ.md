@@ -128,7 +128,7 @@ Here are some typical wrong examples:
 - ❌ antdesign
 - ❌ Antdesign
 
-### Does you guys have any channel for donation? like paypal or alipay.
+### Do you guys have any channel for donation? like paypal or alipay.
 
 No yet.
 
