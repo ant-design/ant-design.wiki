@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="https://npmcdn.com/antd/dist/antd.css">
     <!-- Polyfills -->
     <!--[if lt IE 10]>
-    <script src="https://npmcdn.com/es5-shim@4.5.8/es5-shim.js"></script>
     <script src="https://npmcdn.com/es5-shim@4.5.8/es5-sham.js"></script>
     <script src="https://as.alipayobjects.com/g/component/??console-polyfill/0.2.2/index.js,html5shiv/3.7.2/html5shiv.min.js,media-match/2.0.2/media.match.min.js"></script>
     <script src="https://npmcdn.com/jquery@1.x"></script>
