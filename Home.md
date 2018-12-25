@@ -1,4 +1,4 @@
-Welcome to the ant-design wiki!(🎄Edited by @FeeiCN)
+Welcome to the ant-design wiki!(Edited by @FeeiCN)
 
 <p align="center">
   <a href="http://ant.design">
