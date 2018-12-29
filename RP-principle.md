@@ -11,9 +11,9 @@
 6. **Modification must contains related changelog which contains truthful feedback to user**, and also easy for releaser to check.
 7. Merge PR must get at least **one another collaborator**'s approve.
 8. Daily bugfix, doc update, site maintain, branch merge is free for the principle.
-9. This 此规范用于限制 Ant Design 官方维护者，其他成员提交 PR 时可以自行选择是否遵守。
+9. Ant Design official maintainers must comply with the principle. Other contributor can use PR template optional. 
 
-### Pull Request 模板
+### Pull Request Template
 
 ```jsx
 ### 这个变动的性质是
