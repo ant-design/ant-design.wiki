@@ -1,6 +1,6 @@
 ## Ant Design 新特性提交规范
 
-\[[**English version**](https://github.com/ant-design/ant-design/wiki/RP-principle)]
+\[[**English version**](https://github.com/ant-design/ant-design/wiki/PR-principle)]
 
 0. 此规范适用于 [ant-design]( http://github.com/ant-design/ant-design) 和 [ant-design-pro](http://github.com/ant-design/ant-design-pro)。
 1. [和现在一样的约定](https://ant.design/docs/react/contributing-cn#%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)，所有 `新特性` **必须提交**到 `feature` 分支。
