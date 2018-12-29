@@ -18,8 +18,8 @@
 ```
 ### This is a ...
 
-[x] New feature
-[ ] Other
+- [x] New feature
+- [ ] Other
 
 ### What's the background?
   
