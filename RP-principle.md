@@ -1,6 +1,8 @@
-## Ant Design 新特性提交规范
+## Ant Design PR Principle
 
-0. 此规范适用于 [ant-design]( http://github.com/ant-design/ant-design) 和 [ant-design-pro](http://github.com/ant-design/ant-design-pro)。
+\[[**中文版**](https://github.com/ant-design/ant-design/wiki/PR-%E8%A7%84%E8%8C%83)]
+
+0. This principle is suitable for [ant-design]( http://github.com/ant-design/ant-design) and [ant-design-pro](http://github.com/ant-design/ant-design-pro).
 1. [和现在一样的约定](https://ant.design/docs/react/contributing-cn#%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)，所有 `新特性` **必须提交**到 `feature` 分支。
 2. `新特性` 指那些新功能增加，UI 的明显变化，交互上的改进，底层重构等变更。
 3. `feature` 分支将会锁定，不允许直接提交，**所有变动需要发送 Pull Request**。
