@@ -10,7 +10,7 @@
 5. CI and other check tools pass.
 6. **Modification must contains related changelog which contains truthful feedback to user**, and also easy for releaser to check.
 7. Merge PR must get at least **one another collaborator**'s approve.
-8. Daily bugfix, doc update, site maintain, branch merge is free for the principle.
+8. Daily bugfix, doc update, site maintain, branch merge is free for the principle (But still update through PR for trace).
 9. Ant Design official maintainers must comply with the principle. Other contributor can use PR template optional. 
 
 ### Pull Request Template
