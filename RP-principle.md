@@ -16,18 +16,18 @@
 ### Pull Request Template
 
 ```jsx
-### 这个变动的性质是
+### This is a ...
 
-[x] 新特性提交
-[ ] 其他改动（日常 bugfix、文档、站点改进、分支合并等，不需要填写余下的模板）
+[x] New feature
+[ ] Other
 
-### 需求背景
+### What's the background?
   
-> 1. 描述相关需求的来源。
-> 2. 要解决的问题。
-> 3. 相关的 issue 讨论链接。
+> 1. Describe the source of requirement.
+> 2. Resolve what problem.
+> 3. Related issue link.
   
-### 实现方案和 API
+### Realize of API
   
 > 1. 基本的解决思路和其他可选方案。
 > 2. 列出最终的 API 实现和用法。
