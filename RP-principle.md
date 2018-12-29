@@ -7,11 +7,11 @@
 2. `new feature` contains new feature added, obviously UI modification, interactive update, reconstruction, etc.
 3. `feature` branch is locked and not allow push code directly. **All the modification must use Pull Request**.
 4. **Use follow PR template to submit feature related info**.
-5. 保证  CI 和各类校验工具通过。
-6. **变动必须附带相应的 changelog，将改动如实反馈给用户**，也方便后续发布的同学查阅。
-7. 需要得到**至少另一个维护者**的接受才能合并。
-8. 日常 bugfix、文档、站点改进、分支合并等不在此规范约束范围内。
-9. 此规范用于限制 Ant Design 官方维护者，其他成员提交 PR 时可以自行选择是否遵守。
+5. CI and other check tools pass.
+6. **Modification must contains related changelog which contains truthful feedback to user**, and also easy for releaser to check.
+7. Merge PR must get at least **one another collaborator**'s approve.
+8. Daily bugfix, doc update, site maintain, branch merge is free for the principle.
+9. This 此规范用于限制 Ant Design 官方维护者，其他成员提交 PR 时可以自行选择是否遵守。
 
 ### Pull Request 模板
 
