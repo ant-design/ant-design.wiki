@@ -3,10 +3,10 @@
 \[[**中文版**](https://github.com/ant-design/ant-design/wiki/PR-%E8%A7%84%E8%8C%83)]
 
 0. This principle is suitable for [ant-design]( http://github.com/ant-design/ant-design) and [ant-design-pro](http://github.com/ant-design/ant-design-pro).
-1. [和现在一样的约定](https://ant.design/docs/react/contributing-cn#%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)，所有 `新特性` **必须提交**到 `feature` 分支。
-2. `新特性` 指那些新功能增加，UI 的明显变化，交互上的改进，底层重构等变更。
-3. `feature` 分支将会锁定，不允许直接提交，**所有变动需要发送 Pull Request**。
-4. **按下列 PR 模板提交特性的相关信息**。
+1. [As current agreement](https://ant.design/docs/react/contributing#Branch-Organization), all the `new feature` **must PR** to `feature` branch.
+2. `new feature` contains new feature added, obviously UI modification, interactive update, reconstruction, etc.
+3. `feature` branch is locked and not allow push code directly. **All the modification must use Pull Request**.
+4. **Use follow PR template to submit feature related info**.
 5. 保证  CI 和各类校验工具通过。
 6. **变动必须附带相应的 changelog，将改动如实反馈给用户**，也方便后续发布的同学查阅。
 7. 需要得到**至少另一个维护者**的接受才能合并。
