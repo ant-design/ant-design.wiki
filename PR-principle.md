@@ -15,7 +15,7 @@
 
 ### Pull Request Template
 
-```jsx
+```
 ### This is a ...
 
 [x] New feature
