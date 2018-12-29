@@ -27,30 +27,30 @@
 > 2. Resolve what problem.
 > 3. Related issue link.
   
-### Realize of API
+### API Realization
   
-> 1. 基本的解决思路和其他可选方案。
-> 2. 列出最终的 API 实现和用法。
-> 3. 涉及UI/交互变动需要有截图或 GIF。
+> 1. Basic thought of solution and other optional proposal.
+> 2. List final API realization and usage sample.
+> 3. GIF or snapshot should be provided if includes UI/interactive modification.
   
-### 对用户的影响和可能的风险
+### What's the affect?
 
-> 1. 这个改动对用户端是否有影响？影响的方面有哪些？
-> 2. 预期的 changelog 要怎么写？
-> 3. 是否有可能隐含的 break change 和其他风险？
+> 1. Does this PR affect user? Which part will be affected?
+> 2. What will say in changelog?
+> 3. Does this PR contains potential break change or other risk?
 
-### 请求合并前的自查清单
+### Self Check before Merge
 
-- [x] 文档已补充或无须补充
-- [x] 代码演示已提供或无须提供
-- [x] TypeScript 定义已补充或无须补充
-- [x] Changelog 已提供或无须提供
+- [x] Doc is ready or not need
+- [x] Demo is provided or not need
+- [x] TypeScript definition is ready or not need
+- [x] Changelog provided
 
-### 后续计划
+### Additional Plan?
 
-> 如果这个提交后面还有相关的其他提交和跟进信息，可以写在这里。
+> If this PR related with other PR or following info. You can type here.
 ```
 
 ---
 
-范例：https://github.com/ant-design/ant-design/pull/14003
+Sample：https://github.com/ant-design/ant-design/pull/14003
