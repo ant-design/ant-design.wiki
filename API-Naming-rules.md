@@ -24,5 +24,5 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Before trigger event: `before` + `EventName`
 * After trigger event: `after` + `EventName`
 
-## Current listing api
+## Current listing api & Chinese version
 ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
