@@ -38,13 +38,13 @@ $ npm test
 ### Run test cases for one file
 
 ```bash
-$ npm test -- components/button/__tests__/index.test.js
+$ npm test components/button/__tests__/index.test.js
 ```
 
 ### Update snapshot files
 
 ```bash
-$ npm test -- -u
+$ npm test -u
 ```
 
 ---
