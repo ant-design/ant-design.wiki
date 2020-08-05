@@ -51,5 +51,6 @@ ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
 - No default value use - .
 - Capitalize the first letter in **Description** apart from `someProp`.
 - No period at the end of the **Description**.
+- API order is arranged in alphabetical order, and can be put together under special circumstances (such as: xs sm md).
 
 ref: [#25066](https://github.com/ant-design/ant-design/issues/25066)
