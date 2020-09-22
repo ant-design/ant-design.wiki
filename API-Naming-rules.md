@@ -18,7 +18,7 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Trigger: `trigger`
   * Sub function trigger: `Sub Function` + `Trigger`
   * Trigger on the time point: `xxx` + `On` + `EventName` (e.g. `destroyOnClose`)
-* Component use other component config. Naming as component.(e.g.<Table pagination={{...}} />)
+* Component use other component config. Naming as component.(e.g. `<Table pagination={{...}} />`)
 
 ## Event
 * Trigger event: `on` + `EventName`
