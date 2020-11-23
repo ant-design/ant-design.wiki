@@ -23,6 +23,8 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 
 ## Event
 * Trigger event: `on` + `EventName`
+  * Trigger sub component event: `on` + `SubComponentName` + `EventName` (e.g.`onSearchChange`)
+  * Trigger prop event: `on` + `PropName` + `EventName` (e.g.`onDragStart`)
 * Before trigger event: `before` + `EventName`
 * After trigger event: `after` + `EventName`
 
