@@ -4,6 +4,7 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Initialize prop: `default` + `PropName`
 * Force render: `forceRender`
   * Force render sub component: `force` + `Sub Component Name` + `Render`
+* Sub render: `Sub Component Name`+ `Render`
 * Data Source: `dataSource`
 * Panel visible: popup only `visible`, dropdown `open`, additional popup `popupName` + `Visible` like `tooltipVisible`
 * `children`:
