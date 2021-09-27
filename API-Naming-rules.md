@@ -16,6 +16,7 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Disable: `disabled`
   * sub component: `disabled` + `Sub Component Name`
 * mainly icon: `icon`
+  * Merge with function first: `functionName: { icon }`. e.g. `expandable: { icon: <Smile /> }`
   * Multiple icons: `FunctionName` + `Icon`
 * Trigger: `trigger`
   * Sub function trigger: `Sub Function` + `Trigger`
