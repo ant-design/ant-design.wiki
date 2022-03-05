@@ -15,7 +15,9 @@
 ```bash
 $ npm install
 $ npm start
-$ npm run site:theme-dark // build dark theme
+
+// build dark theme
+$ npm run site:theme-dark
 ```
 
 Then visit http://127.0.0.1:8001
