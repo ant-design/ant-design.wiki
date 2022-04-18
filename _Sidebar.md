@@ -10,6 +10,7 @@
   - [**Document types conventions**](https://github.com/ant-design/ant-design/wiki/Document-types-conventions)
   - [**PR principle**](https://github.com/ant-design/ant-design/wiki/PR-principle)
     - [**API-Naming-rules**](https://github.com/ant-design/ant-design/wiki/API-Naming-rules)
+      - [**Unique Panel Component**](https://github.com/ant-design/ant-design/wiki/Unique-Panel-Component)
 - Maintaining
   - [**旧版文档发布流程**](/ant-design/ant-design/wiki/%E8%80%81%E7%89%88%E6%9C%AC%E5%92%8Cbeta%E7%89%88%E6%9C%AC%E6%96%87%E6%A1%A3%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
   - [**设计文档上传流程**](/ant-design/ant-design/wiki/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3%E4%B8%8A%E4%BC%A0%E6%B5%81%E7%A8%8B)
