@@ -477,7 +477,7 @@ export default genComponentStyleHook(
           fontSize: 14,
           
           // 同级的 className 可以继续使用 &
-          '&-lg': {
+          '&&-lg': {
             fontSize: 16,
           },
           
@@ -500,7 +500,7 @@ export default genComponentStyleHook(
   font-size: 14px;
 }
 /* 同级 */
-.css-dev-only-do-not-override-1qwsfmr.ant-btn-lg {
+.css-dev-only-do-not-override-1qwsfmr.ant-btn.css-dev-only-do-not-override-1qwsfmr.ant-btn-lg {
   font-size: 16px;
 }
 /* 子元素 */
