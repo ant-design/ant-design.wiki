@@ -273,7 +273,8 @@ export default genComponentStyleHook(
 
 
 ## CSS-in-JS 要点
-> CSS-in-JS 库： @ant-design/cssinjs
+> CSS-in-JS 库： [@ant-design/cssinjs](https://github.com/ant-design/cssinjs)
+
 CSS-in-JS 也会有相应的检查，平常在 dev 时会在 console 中打印 warning，这些 warning 都是需要被解决的。
 ### 优先级调整
 在 v5 中，由于 hash 的存在，我们需要对 v4 的一部分样式优先级作调整。所有的 root class 之外的选择器都需要作为其 root class 的子选择器，保证 hash 对所有样式都有控制作用。举个例子：
