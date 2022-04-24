@@ -449,6 +449,9 @@ export default genComponentStyleHook(
         fontSize: 14,
         '&&-lg': {
           fontSize: 16,
+        },
+        '&-inner': {
+          padding: token.paddingXS,
         }
       }
     }
@@ -457,14 +460,17 @@ export default genComponentStyleHook(
 ```
 最终产生的 CSS 是:
 ```css
-.css-dev-only-do-not-override-1rz42q0.ant-btn {
+.css-dev-only-do-not-override-1qwsfmr.ant-btn {
   font-size: 14px;
 }
-.css-dev-only-do-not-override-1rz42q0.ant-btn.css-dev-only-do-not-override-1rz42q0.ant-btn-lg {
+.css-dev-only-do-not-override-1qwsfmr.ant-btn.css-dev-only-do-not-override-1qwsfmr.ant-btn-lg {
   font-size: 16px;
 }
+.css-dev-only-do-not-override-1qwsfmr.ant-btn-inner {
+  padding: 8px;
+}
 ```
-可以发现 `&` 把 hashId 也一起代入进来了，所以根据不同的场景我们需要对 CSS-in-JS 的结构作一定调整，一般来说在不改变原有结构的话可以通过增加一层选择器来解决：
+可以发现 `&` 把 hashId 也一起代入进来了，这里 `&-inner` 就失去了原本的效果，所以根据不同的场景我们需要对 CSS-in-JS 的结构作一定调整。这里就要注意一下**哪些 className 是和 hashId 和 componentCls 在同一个元素上的**，如果在同一个元素上， `&`就可以继续沿用；如果不在同一个元素上，一般就是子元素上，就需要将`&`改为`componentCls`（或者其他选择器），增加一层嵌套以关联 hashId：
 ```tsx
 export default genComponentStyleHook(
   'Button',
@@ -507,4 +513,5 @@ export default genComponentStyleHook(
 .css-dev-only-do-not-override-1qwsfmr.ant-btn .ant-btn-inner {
   padding: 8px;
 }
+
 ```
