@@ -437,7 +437,7 @@ export default genComponentStyleHook(
 ## FAQ
 ### 我应该用 token 里的哪个属性？
 一般来说我们可以通过 v4 使用的 less 变量推断出 v5 中应该使用哪一个 token，比如 v4 中的 `@primary-color` 在 v5 中就是 `colorPriamry`。但还是会有一些 v4 中有但 v5 中没有的变量，比如很多组件级别的变量在 v5 都废弃了，这时可以直接使用原始 token 中提供变量，比如 v4 中有 `@input-height: @control-height`，那么在 v5 中就可以直接使用 `controlHeight`。如果有一些 hard code 的 style，比如 `padding: 12px;`，就可以直接使用已有的 token 替换；如果没有合适的 token 可以使用，那就打上注释 `// FIXME: hard code in v4`，后续再做处理。
-### 为什么 &-xxx 或者 &&-xxx 类似的选择器没有生效？
+### 为什么类似 &-xxx 或者 &&-xxx 的选择器没有生效？
 其实这时可以打开 CSS 面板查看到底生成了什么 CSS
 在 hash 模式下，我们要求组件的最外层元素带上 hashId 作为 className，同时在 `genComponentStyleHook` 中第二个参数返回的 `CSSInterpolation` 中最外层的选择器都会加上 hashId，举个例子：
 ```tsx
