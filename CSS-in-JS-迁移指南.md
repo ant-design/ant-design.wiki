@@ -468,17 +468,43 @@ export default genComponentStyleHook(
 ```tsx
 export default genComponentStyleHook(
   'Button',
-  token => [
-    {
-      [token.componentCls]: {
-        fontSize: 14,
-        [token.componentCls]: {
-          '&-inner': {
+  token => {
+    const { componentCls } = token;
+    
+    return [
+      {
+        [componentCls]: {
+          fontSize: 14,
+          
+          // 同级的 className 可以继续使用 &
+          '&-lg': {
+            fontSize: 16,
+          },
+          
+          // 子元素上的 className 需要嵌套处理，替换原有的 &
+          // &-inner {
+          //   padding: @padding-xs;
+          // }
+          [`${componentCls}-inner`]: {
             padding: token.paddingXS,
           }
         }
       }
-    }
-  ],
+    ];
+  },
 );
+```
+编译结果，符合我们的预期：
+```css
+.css-dev-only-do-not-override-1qwsfmr.ant-btn {
+  font-size: 14px;
+}
+/* 同级 */
+.css-dev-only-do-not-override-1qwsfmr.ant-btn-lg {
+  font-size: 16px;
+}
+/* 子元素 */
+.css-dev-only-do-not-override-1qwsfmr.ant-btn .ant-btn-inner {
+  padding: 8px;
+}
 ```
