@@ -366,8 +366,8 @@ const zoomIn = new Keyframes('antZoomIn', {
 });
 ```
 
-需要注意的是在 `animation` 中使用 `Keyframes` 前，需要将这个 `Keyframes` 声明到组件的 style 中，否则 `@keyframes` 是不会生成的。之后我们就可以直接把 `Keyframes` 当作 `animationName` 的值传入：
 
+之后我们就可以直接把 `Keyframes`当作 `animationName`的值传入，`@keyframes`也会被自动注入 ：
 ```tsx
 // deps-lint-skip-all
 import { genComponentStyleHook, mergeToken } from '../../_util/theme';
@@ -403,8 +403,6 @@ const genButtonStyle: GenerateStyle<ButtonToken> = token => {
       animationName: zoomIn,
       animationDuration: token.motionDurationMid,
       animationTimingFunction: token.motionEaseOutBack,
-      // Or we can declare Keyframes here
-      // zoomIn
     },
   };
 };
@@ -415,13 +413,13 @@ export default genComponentStyleHook(
   token => [
     // Gen-style functions here
     genButtonStyle(token),
-    // Declare Keyframes
-    zoomIn,
   ],
 );
+
 ```
 
-> 注意：推荐将 `Keyframes` 直接赋给 `animationName`，原因是在 hash 模式下 `keyframes` 也会带上 hashId，如果直接将 `Keyframes` 的 `name` 写入 `animation` 将不会有效果。
+> 注意：推荐将 `Keyframes`直接赋给 `animationName`，原因是在 hash 模式下 keyframes 也会带上 hashId，如果直接将 `Keyframes` 的 `name`写入 `animation`将不会有效果。如果不使用上述方法，需要自行注入 keyframes，将 `Keyframes`实例声明在 style 中即可。
+
 ## 辅助工具
 ### Demo Diff
 打开页面右下角的 Dynamic Theme， 上方会有一个 Diff 选项，打开后可以看到当前页面和线上版本的区别。虽然只是简单的对比，有些场景覆盖不到（比如弹窗），但还是有一定意义的，后续会继续迭代优化。所以在迁移时确保打开 Diff 后没有任何会让人眼花的图案出现：
