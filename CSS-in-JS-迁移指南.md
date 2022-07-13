@@ -1,11 +1,24 @@
 ## 概念
+
 > 在做 CSS-in-JS 的迁移之前，先了解一下 v5 相对于 v4 新增的一些概念。
+
 ### Design Token
+
 Design Token 是一个设计系统，简单点说的话可以类比成 v4 就有的 less 变量，是一些原子化的样式变量，比如 border 的线宽、颜色等等，以 JS 变量的形式串联在 antd 组件中。在 v5 中我们用 CSS-in-JS 替代了 less，因此 Design Token 也替代 less 变量支撑起了 v5 的主题系统。
+
 ### Hashed styles
+
 在 v4 及以前的版本中，我们遵循了一套严格且语义化的 class 命名方法，这为每个组件及其不同状态的样式隔离提供了很好的环境。美中不足的是我们需要考虑的还不仅仅是组件间的，还有不同 antd 版本之间的样式隔离，比如在一个系统中存在多个版本的 antd 时，由于 class 的命名都是相通的，不同版本的样式就会产生污染，导致一些预料之外的显示。
 在迁移了 CSS-in-JS 之后，这个问题迎刃而解。我们提供了 hashId，只有在 Design Token 或者版本发生变化时，这个 hashId 才会改变。在组件中，hashId 可以作为 className 赋给 HTML 元素，通常会是 `css-[hash]` 的样子，同时所有的样式都会和这个 hashed class 强相关，比如原本使用的的 `.ant-btn` 选择器会变成 `.css-[hash].ant-btn`。因此不同版本的或者拥有不同 token 的 antd 所产生的样式就被 hashId 隔离开，从而从根本上解决样式污染问题。
+
 ## 如何迁移
+
+### 安装插件
+
+https://marketplace.visualstudio.com/items?itemName=shezhangzhang.antd-design-token
+
+安装 antd v5 cssinjs token vscode 插件，可以在研发时自动展示 token 对应数值。
+
 ### 启用 CSS-in-JS
 > 这里 Button 组件为例
 1. 注释 `components/button/style/index.less` 文件，确保该组件的所有样式都已移除。
