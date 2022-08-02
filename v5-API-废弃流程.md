@@ -25,6 +25,20 @@ const Sample = (props) => {
 }
 ```
 
+补充对应 test case：
+
+```tsx
+it('deprecated warning', () => {
+  const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+
+  render(<Sample propOld="xxx" />);
+
+  expect(errSpy).toHaveBeenCalledWith('xxxxxxxx');
+
+  errSpy.mockRestore();
+});
+```
+
 #### 文档更新
 
 在 Demo 的 markdown 文件中搜索对应 prop，将其替换为最新 prop。
