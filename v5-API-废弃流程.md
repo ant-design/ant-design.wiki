@@ -61,7 +61,7 @@ it('deprecated warning', () => {
 #### 兼容组件
 
 
-在 https://github.com/ant-design/compatible 中，参考 [AutoComplete](https://github.com/ant-design/compatible/blob/c5c43a73be9baabf31e782a0c5eba72962e3ca37/src/AutoComplete.tsx) 添加对应 TS 定义 以及 warning 信息。
+在 https://github.com/ant-design/compatible 中，参考 [AutoComplete](https://github.com/ant-design/compatible/blob/4fdbbcea2c410ea6d4f876985e80b483310d53e1/tests/AutoComplete.test.tsx#L6) 添加对应 TS 定义 以及 warning 信息。
 
 #### 导出组件
 在 `src/index.tsx` 中导出组件：
