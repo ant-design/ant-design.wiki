@@ -13,12 +13,6 @@ Design Token 是一个设计系统，简单点说的话可以类比成 v4 就有
 
 ## 如何迁移
 
-### 安装插件
-
-https://marketplace.visualstudio.com/items?itemName=shezhangzhang.antd-design-token
-
-安装 antd v5 cssinjs token vscode 插件，可以在研发时自动展示 token 对应数值。
-
 ### 启用 CSS-in-JS
 > 这里 Button 组件为例
 1. 注释 `components/button/style/index.less` 文件，确保该组件的所有样式都已移除。
@@ -446,6 +440,8 @@ export default genComponentStyleHook(
 
 ### VSCode 插件
 - [Css to CssInJs](https://marketplace.visualstudio.com/items?itemName=rishabh-rathod.css-to-js):  可用于快速将 CSS 转换为 CSS-in-JS，带有 less 变量的场合下可能不太好用。
+
+- [Token 数值显示](https://marketplace.visualstudio.com/items?itemName=shezhangzhang.antd-design-token): 社区同学 [@shezhangzhang](https://github.com/shezhangzhang) 贡献的插件，可以在研发时自动展示 token 对应数值。
 
 ## FAQ
 ### 我应该用 token 里的哪个属性？
