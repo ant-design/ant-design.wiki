@@ -69,8 +69,8 @@ it('deprecated warning', () => {
 在 `src/index.tsx` 中导出组件：
 
 ```tsx
-import AutoComplete from './AutoComplete';
-export { AutoComplete };
+export { default as Select } from './SelectBase';
+export { default as AutoComplete } from './AutoComplete';
 ```
 
 #### 添加测试
