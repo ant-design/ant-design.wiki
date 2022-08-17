@@ -39,6 +39,8 @@ it('deprecated warning', () => {
 });
 ```
 
+🚨🚨🚨 注意：不要删除或者修改原本的测试用例，总是新增测试用例以防止改动 Break 原本用法 🚨🚨🚨
+
 #### 文档更新
 
 在 Demo 的 markdown 文件中搜索对应 prop，将其替换为最新 prop。
