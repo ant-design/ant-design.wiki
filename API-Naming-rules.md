@@ -6,7 +6,8 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
   * Force render sub component: `force` + `Sub Component Name` + `Render`
 * Sub render: `Sub Component Name`+ `Render`
 * Data Source: `dataSource`
-* Panel visible: popup only `visible`, dropdown `open`, additional popup `popupName` + `Visible` like `tooltipVisible`
+* Panel open: popup & dropdown `open`, additional popup `popupName` + `Open` like `tooltipOpen`
+  * Do not use `visible` to make sure all the visible api align
 * `children`:
   * Mainly display content. To avoid additional prop name.
   * Option list like `Select.Option` or `Tree.TreeNode`.
