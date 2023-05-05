@@ -33,6 +33,23 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Before trigger event: `before` + `EventName`
 * After trigger event: `after` + `EventName`
 
+## Component Token
+`variant (optional)` + `semantic part` + `semantic part variant (optional)` + `css property` + `size (optional)`
+
+All component tokens should follow the structure above, and should not conflict with Global Token.
+* `variant` means this token only works in certain variant, like `horizontal` `borderless`.  
+* `semantic part` means the typical element of component, like `item` `header`.  
+* `semantic part status` means the variant of the semantic part before it, like `hover` `selected`.
+* `css property` means the exact property where the token is used, like `fontSize` `width`.  
+
+For example:
+| v4 | v5 | Note |
+| --- | --- | --- |
+| `@modal-header-bg` | `headerBg` | Remove the component prefix |
+| `@menu-item-color` | `itemColor` | Remove the component prefix | 
+| `@select-item-selected-bg` | `itemSelectedBg` | `selected` is variant of item |
+| `@select-single-item-height-lg` | `singleItemHeightLG` | `single` is variant of Select (by default), `LG` is size of Select |
+
 ## Current listing api & Chinese version
 ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
 
