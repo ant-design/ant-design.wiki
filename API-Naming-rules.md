@@ -50,6 +50,18 @@ For example:
 | `@select-item-selected-bg` | `itemSelectedBg` | `selected` is variant of item |
 | `@select-single-item-height-lg` | `singleItemHeightLG` | `single` is variant of Select (by default), `LG` is size of Select |
 
+Note: Usually we use abbreviation for some words, such as `bg` for `background`, `btn` for `button`. But if there's only one word in variables, we should use full word instead of abbreviation.
+```
+// good
+itemBg
+
+// bad
+bg
+
+// should be
+background
+```
+
 ## Current listing api & Chinese version
 ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
 
