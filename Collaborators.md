@@ -66,6 +66,14 @@ If a bug report is confirmed, it will/should be tagged with `Bug`. If you think 
 
 Here is [a list of features](https://github.com/ant-design/ant-design/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) that had been accepted by Ant Design team. If you want to implement any of them, just comment in relative issue and the maintainer will assign/re-assign it to you.
 
-## Remove yourself from collaborators list
+## Retirement
+
+### Long time unreachable
+
+It has potential security risk for long time unreachable account. We will move inactive collaborators from `@ant-design/ant-design-collaborators` team to `@ant-design/ant-design-collaborators-retirement` team. These team will have less permissions for the repo.
+
+And `@ant-design/ant-design-collaborators-retirement` will be cleaned regularly.
+
+### Remove yourself from collaborators list
 
 If you no longer want to be a collaborator on ant-design, you can [remove yourself](https://help.github.com/articles/removing-yourself-from-a-collaborator-s-repository/).
