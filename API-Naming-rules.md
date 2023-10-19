@@ -36,6 +36,18 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Before trigger event: `before` + `EventName`
 * After trigger event: `after` + `EventName`
 
+## Reference
+
+Component should have `ref` prop. Which should provide the structure:
+
+```tsx
+ComponentRef {
+  nativeElement: HTMLElement;
+  // Other function
+  focus: VoidFunction;
+}
+```
+
 ## Component Token
 `variant (optional)` + `semantic part` + `semantic part variant (optional)` + `css property` + `size/disabled (optional)`
 
