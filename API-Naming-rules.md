@@ -4,8 +4,10 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Initialize prop: `default` + `PropName`
 * Force render: `forceRender`
   * Force render sub component: `force` + `Sub Component Name` + `Render`
-* Sub render: `Sub Component Name`+ `Render`. e.g.
+* Sub Component Render: `Sub Component Name` + `Render`. e.g.
 > panelRender(originNode, info: { SubComponent1, SubComponent2, [somePassedProps]: someValue })
+* Sub Item Render: `Sub Item Name` + `Render`. e.g.
+> cellRender(date, info: { [somePassedProps]: someValue })
 * Data Source: `dataSource`
 * Panel open: popup & dropdown `open`, additional popup `popupName` + `Open` like `tooltipOpen`
   * Do not use `visible` to make sure all the visible api align
