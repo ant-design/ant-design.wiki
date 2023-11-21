@@ -66,6 +66,13 @@ If a bug report is confirmed, it will/should be tagged with `Bug`. If you think 
 
 Here is [a list of features](https://github.com/ant-design/ant-design/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) that had been accepted by Ant Design team. If you want to implement any of them, just comment in relative issue and the maintainer will assign/re-assign it to you.
 
+## Certificate
+
+Ant Design provides certificate for core contributor. The certificate requires (one of the rule match):
+
+* Collaborator
+* Key feature confirmed by social
+
 ## Retirement
 
 ### Long time unreachable
