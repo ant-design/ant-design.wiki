@@ -37,6 +37,7 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
   * Trigger prop event: `on` + `PropName` + `EventName` (e.g.`onDragStart`)
 * Before trigger event: `before` + `EventName`
 * After trigger event: `after` + `EventName`
+* After continuous action, such as drag Slider: `on` + `EventName` + `Complete`
 
 ## Reference
 
