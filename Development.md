@@ -59,3 +59,14 @@ $ npm update && npm run deploy
 ```
 
 npm publish tip for Administrators：[[轮值规则和版本发布流程]]
+
+## Run Visual-Regression Diff locally
+
+> [!INFO]
+> ImageSnapshots from target branch should named as `imageSnapshots-{targetBranch}` in projectRoot, like `imageSnapshots-master`.
+> Download imageSnapshots from target branch or run `npm run test-image` locally on target branch to generate imageSnapshots
+
+```bash
+# --base-ref should be the target branch you want to compare
+LOCAL=1 npm run visual-regression -- --base-ref=master --pr-id=anything
+```
