@@ -30,6 +30,8 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * Component use other component config. Naming as component.(e.g. `<Table pagination={{...}} />`)
 * ClassName: `className`
   * Additional classes should be merged into `classes` (e.g. `<Button classes={{ inner: 'custom-inner' }} />`)
+* Format
+  * Not modify value when blur: `preserveInvalidOnBlur`
 
 ## Event
 * Trigger event: `on` + `EventName`
