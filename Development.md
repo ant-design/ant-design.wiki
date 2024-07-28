@@ -72,5 +72,5 @@ npm publish tip for Administrators：[[轮值规则和版本发布流程]]
 ```bash
 npm run test-image
 # --base-ref should be the target branch you want to compare
-LOCAL=1 npm run visual-regression -- --base-ref=master --pr-id=anything
+LOCAL=1 npm run test:visual-regression -- --base-ref=master --pr-id=anything
 ```
