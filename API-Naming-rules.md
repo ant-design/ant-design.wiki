@@ -101,3 +101,33 @@ ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
 - API order is arranged in alphabetical order, and can be put together under special circumstances (such as: xs sm md).
 
 ref: [#25066](https://github.com/ant-design/ant-design/issues/25066)
+
+### Semantic Structure
+
+For most component, there are the same shared structure. If not in the list, query for exist first:
+
+#### Container Component
+
+* root
+  * mask
+  * section
+    * header
+      * title
+    * body
+      * content
+    * footer
+
+#### Simple Component
+
+* root
+  * icon (When not have `prefix` or `suffix`)
+  * prefix
+  * [input] (The special part of certain component, e.g. Input)
+  * suffix
+
+#### Popup Component
+
+* popup
+  * list (When Select like component)
+    * listItem
+  * 
