@@ -108,7 +108,7 @@ For most component, there are the same shared structure. If not in the list, que
 
 #### Container Component
 
-* root
+* root (root is not as `rootClassName`,`root` only take effect on one dom not all the top dom)
   * mask
   * section
     * header
