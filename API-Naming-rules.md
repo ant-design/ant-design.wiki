@@ -109,7 +109,7 @@ For most component, there are the same shared structure. If not in the list, que
 #### Container Component
 
 * root (root is not as `rootClassName`,`root` only take effect on one dom not all the top dom)
-  * cover/mask: Inline element using `cover` absolute element use `mask`. Ref: `Image cover` or `Modal mask`
+  * cover/mask: Inline element using `cover` & absolute element use `mask`. Ref: `Image cover` or `Modal mask`
   * section
     * header
       * title
