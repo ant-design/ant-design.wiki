@@ -130,4 +130,22 @@ For most component, there are the same shared structure. If not in the list, que
 * popup
   * list (When Select like component)
     * listItem
-  * 
+
+#### Complex Sample
+
+```tsx
+<Image
+  classNames={{
+    root: 'my-root',
+    image: 'my-image',
+    cover: 'my-cover',
+    popup: {
+      root: 'my-popup-root',
+      mask: 'my-popup-mask',
+      body: 'my-popup-body',
+      footer: 'my-popup-footer',
+      actions: 'my-popup-actions',
+    },
+  }}
+/>
+```
