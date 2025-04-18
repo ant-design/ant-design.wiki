@@ -129,7 +129,14 @@ For most component, there are the same shared structure. If not in the list, que
 
 * popup
   * list (When Select like component)
-    * listItem
+  * listItem
+
+or
+
+* popup
+  * header
+  * body
+  * footer
 
 #### Complex Sample
 
