@@ -127,13 +127,17 @@ For most component, there are the same shared structure. If not in the list, que
 
 #### Popup Component
 
+🚨 `popup` must be a object structure.
+
 * popup
+  * root
   * list (When Select like component)
   * listItem
 
 or
 
 * popup
+  * root
   * header
   * body
   * footer
