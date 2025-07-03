@@ -41,6 +41,11 @@ Basically, antd naming requires **FULL NAME** instead of Abbreviation.
 * After trigger event: `after` + `EventName`
 * After continuous action, such as drag Slider: `on` + `EventName` + `Complete`
 
+## Common Name
+
+* placement: Not `position`
+* Orientation: Not `layout` `type` `direction`
+
 ## Reference
 
 Component should have `ref` prop. Which should provide the structure:
