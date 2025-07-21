@@ -138,7 +138,9 @@ For most component, there are the same shared structure. If not in the list, que
 * popup
   * root
   * list (When Select like component)
-  * listItem
+  * item
+  * itemIcon
+  * itemTitle (All item semantic name should be flatten)
 
 or
 
