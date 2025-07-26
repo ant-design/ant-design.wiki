@@ -117,12 +117,12 @@ For most component, there are the same shared structure. If not in the list, que
   * cover/mask: Inline element using `cover` & absolute element use `mask`. Ref: `Image cover` or `Modal mask`
   * wrapper (optional, only use when must have this additional dom)
     * container (optional, use if dom has background or border style)
-    * section (optional, use first than wrapper)
-      * header
-        * title
-      * body
-        * content
-      * footer
+      * section (optional, use first than wrapper)
+        * header
+          * title
+        * body
+          * content
+        * footer
 
 #### Simple Component
 
