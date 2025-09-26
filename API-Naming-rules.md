@@ -116,8 +116,8 @@ For most component, there are the same shared structure. If not in the list, que
 * root (root is not as `rootClassName`,`root` only take effect on one dom not all the top dom)
   * cover/mask: Inline element using `cover` & absolute element use `mask`. Ref: `Image cover` or `Modal mask`
   * wrapper (optional, only use when must have this additional dom)
-    * container (optional, use if dom has background or border style)
-      * section (optional, use first than wrapper)
+    * container (optional, use if dom has background, border, padding style)
+      * section (optional, use first than wrapper. Not inculde user visible style but dom strcutre only)
         * header
           * title
         * body
