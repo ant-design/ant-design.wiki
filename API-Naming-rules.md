@@ -86,7 +86,7 @@ ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
 | Property      | Description                   | Type                           | Default |
 | --------- | ---------------------- | ------------------------------ | ------ |
 | htmlType | xxx        | string                               | `button `      |
-| type          | xxx           | `horizontal ` \| `vertical `  | `horizontal` | 
+| type          | xxx           | `line` \| `circle`  | `line` | 
 | disabled  | xxx           | boolean                            | false  |
 | minLength      | xxx                         | number                           | 0      |
 |  style      | xxx                    | CSSProperties                  | -   |
@@ -104,6 +104,12 @@ ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
 - Capitalize the first letter in **Description** apart from `someProp`.
 - No period at the end of the **Description**.
 - API order is arranged in alphabetical order, and can be put together under special circumstances (such as: xs sm md).
+
+#### API Laws
+
+- ***type*** or ***mode***:
+  - When UI interactive change use `type`(e.g. Progress).
+  - When same UI but functional diff, use `mode`(e.g. Select).
 
 ref: [#25066](https://github.com/ant-design/ant-design/issues/25066)
 
