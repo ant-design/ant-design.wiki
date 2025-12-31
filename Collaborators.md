@@ -1,6 +1,9 @@
 ## How to Apply for Being A Collaborator
 
-If you had contributed to Ant Design for a long time, and you are going to contribute. You can comment in [#3222](https://github.com/ant-design/ant-design/issues/3222), then the community will thumbs up or thumbs down. If many people think that you will be a good collaborator, we will add you to the collaborators list.
+If you had contributed to Ant Design for a long time, and you are going to contribute. You can comment in [#3222](https://github.com/ant-design/ant-design/issues/3222), then the community will thumbs up or thumbs down. If many people think that you will be a good collaborator, we will add you to the collaborators list. To join as a collaborator, you must meet both of the following criteria:
+
+1. Consistent engagement in maintenance: This includes, but is not limited to, participating in Issues, PRs, and Discussions. This is essential for the current collaborators to get to know you.
+2. A significant contribution: This could be a new component, a major refactoring, or a critical, long-standing feature. A great place to find one is in our "Help Wanted" section.
 
 ## Advice for Collaborator
 
@@ -89,7 +92,10 @@ If you no longer want to be a collaborator on ant-design, you can [remove yourse
 
 ## 如何申请成为协作者
 
-如果你长期为 Ant Design 做贡献，并且打算继续贡献，你可以在 [#3222](https://github.com/ant-design/ant-design/issues/3222) 中发表评论，然后社区将会对你进行点赞或点踩。如果很多人认为你会是一个好的协作者，我们将会把你加入协作者列表。
+如果你长期为 Ant Design 做贡献，并且打算继续贡献，你可以在 [#3222](https://github.com/ant-design/ant-design/issues/3222) 中发表评论，然后社区将会对你进行点赞或点踩。如果很多人认为你会是一个好的协作者，我们将会把你加入协作者列表。加入协作者需要同时满足以下两点：
+
+1. 持续性的参与维护：包括不仅限于参与 Issue、PR、Discussion 的维护，这对现有的协作者认识你十分重要。
+2. 一个重要的新特性：一个新的组件、一次大的重构或者一个困扰多年但是又非常重要的功能。快从 Help Wanted 中找一找吧。
 
 ## 对协作者的建议
 
