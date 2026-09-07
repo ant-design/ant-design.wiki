@@ -138,6 +138,26 @@ For most component, there are the same shared structure. If not in the list, que
   * [input] (The special part of certain component, e.g. Input)
   * suffix
 
+#### clear
+
+`clear` is a special semantic. If a component always show the `suffix`. The `clear` element will be the same layer of `suffix`.
+If `suffix` do not show by default, `clear` will be the sub element of `suffix`. e.g.
+
+##### Select
+
+* root
+  * ...
+  * suffix
+  * clear (absolute position to override the suffix)
+
+##### Input
+
+* root
+  * ...
+  * suffix
+    * clear (before the real suffix content)
+    * [suffix](content of <Component suffix="xxx" />)
+
 #### Popup Component
 
 🚨 `popup` must be a object structure.
