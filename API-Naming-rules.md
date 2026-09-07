@@ -113,11 +113,11 @@ ref: [#16048](https://github.com/ant-design/ant-design/issues/16048)
 
 ref: [#25066](https://github.com/ant-design/ant-design/issues/25066)
 
-### Semantic Structure
+## Semantic Structure
 
 For most component, there are the same shared structure. If not in the list, query for exist first:
 
-#### Container Component
+### Container Component
 
 * root (root is not as `rootClassName`,`root` only take effect on one dom not all the top dom)
   * cover/mask: Inline element using `cover` & absolute element use `mask`. Ref: `Image cover` or `Modal mask`
@@ -130,7 +130,7 @@ For most component, there are the same shared structure. If not in the list, que
           * content
         * footer
 
-#### Simple Component
+### Simple Component
 
 * root
   * icon (When not have `prefix` or `suffix`)
@@ -138,19 +138,19 @@ For most component, there are the same shared structure. If not in the list, que
   * [input] (The special part of certain component, e.g. Input)
   * suffix
 
-#### clear
+### clear
 
 `clear` is a special semantic. If a component always show the `suffix`. The `clear` element will be the same layer of `suffix`.
 If `suffix` do not show by default, `clear` will be the sub element of `suffix`. e.g.
 
-##### Select
+#### Select
 
 * root
   * ...
   * suffix
   * clear (absolute position to override the suffix)
 
-##### Input
+#### Input
 
 * root
   * ...
@@ -158,7 +158,7 @@ If `suffix` do not show by default, `clear` will be the sub element of `suffix`.
     * clear (before the real suffix content)
     * [suffix](content of <Component suffix="xxx" />)
 
-#### Popup Component
+### Popup Component
 
 🚨 `popup` must be a object structure.
 
@@ -177,7 +177,7 @@ or
   * body
   * footer
 
-#### Complex Sample
+### Complex Sample
 
 ```tsx
 <Image
